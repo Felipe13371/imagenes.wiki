@@ -1,0 +1,1 @@
+![imagen 1](https://periferiaitgrouptfs.visualstudio.com/a4e9024b-b2f4-49d3-afe3-3b97a631f766/_apis/wit/attachments/f66ea770-6daa-4c08-96ea-08eea27d7c42?fileName=image.png)Welcome to the imagenes wiki!
