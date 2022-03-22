@@ -1,1 +1,4 @@
-![imagen 1](https://periferiaitgrouptfs.visualstudio.com/a4e9024b-b2f4-49d3-afe3-3b97a631f766/_apis/wit/attachments/f66ea770-6daa-4c08-96ea-08eea27d7c42?fileName=image.png)Welcome to the imagenes wiki!
+![MicrosoftTeams-image (1)](https://user-images.githubusercontent.com/89104579/159590553-d7775af5-8452-4419-8c44-94e90d5688f3.png)
+
+![MicrosoftTeams-image](https://user-images.githubusercontent.com/89104579/159590567-f176d845-84c7-432f-b6c3-c5f95b23de27.png)
+
