@@ -9,8 +9,5 @@ https://user-images.githubusercontent.com/89104579/159718607-d027fda4-10fb-411d-
 
 
 
-![CONDICIONES](https://user-images.githubusercontent.com/89104579/187686755-9f3306cb-a59e-435e-95ae-5aec00d76652.PNG)
-![formacionAcademica](https://user-images.githubusercontent.com/89104579/187686835-2be206df-5c14-4693-8a97-9adea72b5189.PNG)
-![idioma](https://user-images.githubusercontent.com/89104579/187686887-efc55755-3372-4808-a4fb-045a3f2309eb.PNG)
-![liderar](https://user-images.githubusercontent.com/89104579/187686951-bb8e4dda-4a99-4d34-aaaa-0a5bd20261eb.PNG)
-![mejorarhabs](https://user-images.githubusercontent.com/89104579/187687034-cb0f16a8-5f9a-426f-aada-eee643177866.PNG)
+
+![Mejorar condiciones laborales](https://user-images.githubusercontent.com/89104579/Mejorar condiciones laborales.PNG)
