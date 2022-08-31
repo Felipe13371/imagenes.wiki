@@ -12,5 +12,5 @@ https://user-images.githubusercontent.com/89104579/159718607-d027fda4-10fb-411d-
 ![formacionAcademica](https://user-images.githubusercontent.com/89104579/187556257-6e30b9d2-4fc4-4826-bfe9-0bf6488144f7.PNG)
 ![liderar](https://user-images.githubusercontent.com/89104579/187556314-dbfafdff-6559-4b68-af91-8704bfc0e229.PNG)
 ![mejorarhabs](https://user-images.githubusercontent.com/89104579/187556326-636c838e-de0c-4e6a-8fd3-7d0981161bb7.PNG)
-![nuevastecnologias](https://user-images.githubusercontent.com/89104579/187556373-83985726-a4cd-407a-9ef7-424c5504c539.PNG)
+![nuevastecnologias](https://user-images.githubusercontent.com/89104579/187556373-83985726-a4cd-407a-9ef7-424c5504c539.JPG)
 
